@@ -1,0 +1,4 @@
+# Third-party shader files (TextMesh Pro) are not counted in the language bar
+*.shader linguist-vendored
+*.cginc linguist-vendored
+*.hlsl linguist-vendored
